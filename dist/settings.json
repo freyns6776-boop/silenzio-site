@@ -1,0 +1,37 @@
+{
+  "title": "Silenzio Smoke",
+  "logo": "Silenzio Smoke",
+  "telegram": "silenzio55",
+  "channel": "SilenzioSmoke",
+  "tz": "Asia/Omsk",
+  "hero": {
+    "title": "Silenzio Smoke — твой стиль\nи густой пар",
+    "text": "Оригинальные девайсы, топовые жидкости и расходники в наличии.",
+    "btn": "Перейти в каталог"
+  },
+  "headerBtn": "Заказать в Telegram",
+  "catalogTitle": "Каталог",
+  "allLabel": "Все товары",
+  "emptyText": "Скоро здесь появятся товары",
+  "cats": {
+    "liquids": {"name": "Жидкости", "icon": "💧"},
+    "devices": {"name": "Устройства", "icon": "🔋"},
+    "carts": {"name": "Картриджи", "icon": "⚙️"}
+  },
+  "contactsNav": "Контакты",
+  "whyTitle": "Почему мы",
+  "adv": [
+    {"icon": "✔", "text": "Проверенный товар"},
+    {"icon": "📦", "text": "Актуальное наличие"}
+  ],
+  "helpText": "Помощь с выбором →",
+  "deliveryTitle": "Контакты",
+  "deliveryText": "",
+  "footer": {"channelText": "Telegram-канал", "orderText": "Написать для заказа", "text": ""},
+  "promos": [
+    {"id": "p1", "on": true, "title": "Акция 2 жидкости", "banner": "🔥 <b>Акция:</b> берёшь 2 жидкости — скидка 50 ₽!", "note": "(за каждую пару, считается в корзине автоматически)", "type": "set", "cat": "liquids", "n": 2, "off": 50, "pct": 10, "min": 0}
+  ],
+  "notify": {"cart": true, "order": true},
+  "maintenance": {"on": false, "text": "Магазин временно закрыт. Скоро вернёмся!"},
+  "age": {"on": false, "text": "Сайт содержит информацию о никотинсодержащей продукции. Вам есть 18 лет?"}
+}

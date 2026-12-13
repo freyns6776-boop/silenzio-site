@@ -1,0 +1,13 @@
+{
+  "telegram": "silenzio55",
+  "channel": "SilenzioSmoke",
+  "products": [
+    {"id": 1, "cat": "liquids", "name": "isterika Самоубийца v2", "specs": "Лесные ягоды", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 2, "cat": "liquids", "name": "Rick and Morty Bad Acid", "specs": "Лимонные леденцы", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 3, "cat": "liquids", "name": "Rick and Morty Bad Acid", "specs": "Лимонная кислота с клюквой", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 4, "cat": "liquids", "name": "Злая Монашка TPL", "specs": "Кислый апельсин", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 5, "cat": "liquids", "name": "Злая Монашка TPL", "specs": "Ананасовый сок", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 6, "cat": "liquids", "name": "Annima", "specs": "Кислые лесные ягоды", "price": 450, "img": "img/soon.jpg", "stock": true, "meta": "30 мл · 70 мг"},
+    {"id": 7, "cat": "carts", "name": "Баки на XROS", "specs": "0.6 Ом", "price": 300, "img": "img/soon.jpg", "stock": true}
+  ]
+}
